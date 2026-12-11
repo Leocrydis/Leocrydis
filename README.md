@@ -1,4 +1,4 @@
-### Hi, I'm Isaiah 👋
+### Hi, I'm Leocyrdis 👋
 
 Design engineer and software developer at **FSF Manufacturing**, working in sheet metal fabrication.
 I build the tools that sit between CAD, the ERP and the shop floor, and I want CAD/CAM software that runs well on both **Linux and Windows**.
